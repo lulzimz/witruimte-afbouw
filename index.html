@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Witruimte Afbouw – Stucwerk & gipsplaten in Rotterdam</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+:root{--ink:#1d2226;--muted:#5d666d;--paper:#f6f4f0;--card:#fff;--line:#e2ddd5;--accent:#c2582b;--dark:#22292e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper)}
+html[lang=nl] [data-l=en],html[lang=en] [data-l=nl]{display:none!important}
+.wrap{max-width:1100px;margin:auto;padding:0 22px}
+.demo{background:var(--dark);color:#fff;text-align:center;font-size:13px;padding:6px 12px}
+header{position:sticky;top:0;background:rgba(246,244,240,.95);border-bottom:1px solid var(--line);z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:21px;letter-spacing:-.02em}
+.logo span{color:var(--accent)}
+nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-size:15px}
+.lang{border:1px solid var(--ink);background:none;border-radius:20px;padding:4px 14px;font-family:inherit;font-weight:600;font-size:13px;cursor:pointer;color:var(--ink)}
+.btn{display:inline-block;background:var(--accent);color:#fff;border:0;border-radius:6px;padding:13px 24px;font-family:inherit;font-weight:600;font-size:16px;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+h1{font-size:clamp(34px,5.4vw,58px);line-height:1.08;letter-spacing:-.03em}
+h2{font-size:clamp(27px,3.6vw,38px);line-height:1.15;letter-spacing:-.02em;margin-bottom:10px}
+h3{font-size:20px;margin-bottom:6px}
+p.sub{color:var(--muted);max-width:620px}
+section{padding:80px 0;scroll-margin-top:84px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero p{margin:20px 0 28px;color:var(--muted);font-size:19px}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap}
+.room{width:100%;border-radius:14px;display:block;box-shadow:0 24px 50px rgba(0,0,0,.14)}
+.glow{opacity:0;transition:opacity .5s}
+.lit .glow{opacity:1}
+.toggle{margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.card svg{width:44px;height:44px;margin-bottom:16px;fill:none;stroke:var(--accent);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+.card ul{list-style:none;margin-top:12px;font-size:15px;color:var(--muted)}
+.card li{border-top:1px solid var(--line);padding:6px 0}
+.compare{position:relative;margin-top:36px;border-radius:14px;overflow:hidden;aspect-ratio:16/7}
+.compare div{position:absolute;inset:0}
+.before{background:repeating-linear-gradient(0deg,transparent 0 38px,#5a4a40 38px 42px),repeating-linear-gradient(90deg,#9a6650 0 88px,#5a4a40 88px 92px)}
+.after{background:linear-gradient(120deg,#fbfaf7,#e9e5de);clip-path:inset(0 0 0 var(--pos,50%));border-left:0}
+.compare b{position:absolute;top:14px;background:var(--dark);color:#fff;border-radius:4px;padding:3px 10px;font-size:13px;z-index:2}
+.handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:4px;margin-left:-2px;background:var(--accent);z-index:3}
+.compare input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:4}
+.dark{background:var(--dark);color:#fff}
+.dark p.sub,.dark .step p{color:#b9c2c8}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:36px}
+.step{border-top:3px solid var(--accent);padding-top:16px}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+form{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px;display:grid;gap:14px}
+label{font-size:14px;font-weight:600;display:grid;gap:5px}
+input,select,textarea{font-family:inherit;font-weight:400;font-size:16px;padding:11px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);width:100%}
+#ok{display:none;color:#1f7a45;font-weight:600}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0}.map{width:100%;border-radius:12px;display:block}footer a{color:inherit}
+@media(max-width:560px){.info{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--muted)}
+@media(max-width:900px){.hero .wrap,.contact .wrap{grid-template-columns:1fr}.grid,.steps{grid-template-columns:1fr 1fr}section{padding:56px 0}}
+@media(max-width:560px){.grid,.steps{grid-template-columns:1fr}.compare{aspect-ratio:4/3}nav a{display:none}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <div class="logo">Witruimte<span>.</span>Afbouw</div>
+  <nav>
+    <a href="#leistungen"><span data-l="nl">Diensten</span><span data-l="en">Services</span></a>
+    <a href="#vorher"><span data-l="nl">Voor / Na</span><span data-l="en">Before / After</span></a>
+    <a href="#ablauf"><span data-l="nl">Werkwijze</span><span data-l="en">Process</span></a>
+    <a href="#kontakt"><span data-l="nl">Contact</span><span data-l="en">Contact</span></a>
+    <a href="#kontakt"><strong>☎ <span data-l="nl">Bel ons</span><span data-l="en">Call us</span></strong></a>
+    <button class="lang" id="lang">EN</button>
+  </nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <h1><span data-l="nl">Wanden en plafonds die een ruimte afmaken.</span><span data-l="en">Walls and ceilings that finish a room.</span></h1>
+    <p><span data-l="nl">Gipsplaatwanden, stucwerk, schilderwerk en sierplafonds in Rotterdam en omgeving. Alles door één team.</span><span data-l="en">Drywall, plastering, painting and decorative ceilings in and around Rotterdam. All from one team.</span></p>
+    <div class="actions">
+      <a class="btn" href="#kontakt"><span data-l="nl">Offerte aanvragen</span><span data-l="en">Request a quote</span></a>
+      <a class="btn alt" href="#leistungen"><span data-l="nl">Onze diensten</span><span data-l="en">Our services</span></a>
+    </div>
+  </div>
+  <div>
+    <svg class="room lit" id="room" viewBox="0 0 500 400" role="img" aria-label="Ruimte met lichtplafond">
+      <rect width="500" height="400" fill="#d9d4cc"/>
+      <polygon points="0,0 500,0 400,90 100,90" fill="#efece6"/>
+      <polygon points="0,0 100,90 100,300 0,400" fill="#cbc5bb"/>
+      <polygon points="500,0 400,90 400,300 500,400" fill="#c2bbb0"/>
+      <rect x="100" y="90" width="300" height="210" fill="#e6e2db"/>
+      <polygon points="0,400 100,300 400,300 500,400" fill="#8d7257"/>
+      <polygon points="90,20 410,20 362,68 138,68" fill="#fbfaf8"/>
+      <g class="glow"><polygon points="90,20 410,20 362,68 138,68" fill="none" stroke="#ffd27a" stroke-width="14" opacity=".45"/><polygon points="90,20 410,20 362,68 138,68" fill="none" stroke="#fff1c9" stroke-width="4"/>
+      <circle cx="170" cy="44" r="6" fill="#fff6da"/><circle cx="250" cy="44" r="6" fill="#fff6da"/><circle cx="330" cy="44" r="6" fill="#fff6da"/></g>
+      <rect x="135" y="135" width="90" height="110" fill="none" stroke="#fff" stroke-width="7"/>
+      <rect x="275" y="135" width="90" height="110" fill="none" stroke="#fff" stroke-width="7"/>
+      <rect x="165" y="262" width="170" height="52" rx="12" fill="#3d4a52"/>
+    </svg>
+    <button class="btn alt toggle" id="light"><span data-l="nl">Licht aan / uit</span><span data-l="en">Light on / off</span></button>
+  </div>
+</div></section>
+
+<section id="leistungen"><div class="wrap">
+  <h2><span data-l="nl">Onze diensten</span><span data-l="en">Our services</span></h2>
+  <p class="sub"><span data-l="nl">Voor nieuwbouw, renovatie en bedrijfsruimtes.</span><span data-l="en">For new builds, renovations and commercial spaces.</span></p>
+  <div class="grid">
+    <div class="card"><svg viewBox="0 0 48 48"><path d="M6 8h36v32H6zM18 8v32M30 8v32"/></svg><h3><span data-l="nl">Gipsplaatwerk</span><span data-l="en">Drywall</span></h3>
+      <ul data-l="nl"><li>Scheidingswanden</li><li>Verlaagde plafonds</li><li>Zolderafbouw</li></ul><ul data-l="en"><li>Partition walls</li><li>Suspended ceilings</li><li>Loft conversion</li></ul></div>
+    <div class="card"><svg viewBox="0 0 48 48"><path d="M8 30l24-18 8 10-24 18zM24 20l-6-12"/></svg><h3><span data-l="nl">Stucwerk</span><span data-l="en">Plastering</span></h3>
+      <ul data-l="nl"><li>Binnenstucwerk</li><li>Buitenstucwerk</li><li>Spuitwerk</li></ul><ul data-l="en"><li>Interior plaster</li><li>Exterior render</li><li>Machine plastering</li></ul></div>
+    <div class="card"><svg viewBox="0 0 48 48"><path d="M8 8h28v12H8zM36 14h5v12H24v6M20 32h8v10h-8z"/></svg><h3><span data-l="nl">Schilderen & afwerken</span><span data-l="en">Painting & filling</span></h3>
+      <ul data-l="nl"><li>Glad afwerken Q2–Q4</li><li>Binnenschilderwerk</li><li>Behangen</li></ul><ul data-l="en"><li>Skim finish Q2–Q4</li><li>Interior painting</li><li>Wallpapering</li></ul></div>
+    <div class="card"><svg viewBox="0 0 48 48"><path d="M4 10h40L34 22H14zM14 22v4h20v-4M24 30v8M14 30l-4 6M34 30l4 6"/></svg><h3><span data-l="nl">Sierstuc & plafonds</span><span data-l="en">Stucco & ceilings</span></h3>
+      <ul data-l="nl"><li>Sierlijsten</li><li>Lichtplafonds</li><li>Restauratie van oude panden</li></ul><ul data-l="en"><li>Cornices and mouldings</li><li>Illuminated ceilings</li><li>Period restoration</li></ul></div>
+  </div>
+</div></section>
+
+<section id="vorher" style="padding-top:0"><div class="wrap">
+  <h2><span data-l="nl">Voor en na</span><span data-l="en">Before and after</span></h2>
+  <p class="sub"><span data-l="nl">Versleep de schuifknop en bekijk het verschil.</span><span data-l="en">Drag the slider to see the difference.</span></p>
+  <div class="compare" id="cmp">
+    <div class="before"></div><div class="after"></div>
+    <b style="left:14px"><span data-l="nl">Voor</span><span data-l="en">Before</span></b>
+    <b style="right:14px"><span data-l="nl">Na</span><span data-l="en">After</span></b>
+    <span class="handle"></span>
+    <input type="range" min="0" max="100" value="50" aria-label="Voor en na" id="range">
+  </div>
+</div></section>
+
+<section class="dark" id="ablauf"><div class="wrap">
+  <h2><span data-l="nl">Zo verloopt uw project</span><span data-l="en">How your project runs</span></h2>
+  <div class="steps">
+    <div class="step"><h3><span data-l="nl">1. Aanvraag</span><span data-l="en">1. Enquiry</span></h3><p><span data-l="nl">U beschrijft kort uw plannen.</span><span data-l="en">You briefly describe your project.</span></p></div>
+    <div class="step"><h3><span data-l="nl">2. Inmeten</span><span data-l="en">2. Site visit</span></h3><p><span data-l="nl">Wij meten op locatie en geven advies.</span><span data-l="en">We measure on site and advise you.</span></p></div>
+    <div class="step"><h3><span data-l="nl">3. Offerte</span><span data-l="en">3. Quote</span></h3><p><span data-l="nl">U ontvangt een duidelijke, schriftelijke offerte.</span><span data-l="en">You get a clear written quote.</span></p></div>
+    <div class="step"><h3><span data-l="nl">4. Uitvoering</span><span data-l="en">4. Work</span></h3><p><span data-l="nl">Netjes, op tijd en met oplevering.</span><span data-l="en">Clean, on schedule, with a final sign-off.</span></p></div>
+  </div>
+</div></section>
+
+<section class="contact" id="kontakt"><div class="wrap">
+  <div>
+    <h2><span data-l="nl">Gratis offerte</span><span data-l="en">Free quote</span></h2>
+    <p class="sub"><span data-l="nl">Stuur ons een bericht, wij nemen contact met u op.</span><span data-l="en">Write to us and we will get back to you.</span></p>
+    <div class="info">
+      <p><strong>Witruimte Afbouw</strong><br>Rotterdam</p>
+      <p><a class="btn alt" href="#form"><span data-l="nl">Bel of WhatsApp ons</span><span data-l="en">Call or WhatsApp us</span></a></p>
+      <p><strong><span data-l="nl">Openingstijden</span><span data-l="en">Opening hours</span></strong><br><span data-l="nl">Ma–vr: 07:00–17:00 uur</span><span data-l="en">Mon–Fri: 7 am – 5 pm</span><br><span data-l="nl">Za: op afspraak</span><span data-l="en">Sat: by appointment</span><br><span data-l="nl">Zo: gesloten</span><span data-l="en">Sun: closed</span></p>
+      <p><strong><span data-l="nl">Werkgebied</span><span data-l="en">Service area</span></strong><br>Rotterdam, Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht</p>
+    </div>
+    <svg class="map" viewBox="0 0 400 180" role="img" aria-label="Kaart"><rect width="400" height="180" fill="#e8e4dc"/><path d="M0 120C90 90 160 150 250 100S350 60 400 70M80 0L140 180M290 0L250 180M0 45H400" fill="none" stroke="#fff" stroke-width="9"/><path d="M200 112c-14-18-22-28-22-40a22 22 0 1 1 44 0c0 12-8 22-22 40z" fill="#c2582b"/><circle cx="200" cy="72" r="8" fill="#fff"/></svg>
+  </div>
+  <form id="form">
+    <label><span data-l="nl">Naam</span><span data-l="en">Name</span><input required></label>
+    <label>E-mail<input type="email" required></label>
+    <label><span data-l="nl">Dienst</span><span data-l="en">Service</span>
+      <select><option>Gipsplaatwerk / Drywall</option><option>Stucwerk / Plastering</option><option>Schilderwerk / Painting</option><option>Sierstuc / Stucco</option></select></label>
+    <label><span data-l="nl">Bericht</span><span data-l="en">Message</span><textarea rows="4"></textarea></label>
+    <button class="btn"><span data-l="nl">Aanvraag versturen</span><span data-l="en">Send enquiry</span></button>
+    <p id="ok"><span data-l="nl">Bedankt voor uw aanvraag.</span><span data-l="en">Thank you for your enquiry.</span></p>
+  </form>
+</div></section>
+
+<footer><div class="wrap">© 2026 Witruimte Afbouw · Rotterdam</div></footer>
+
+<script>
+const $=id=>document.getElementById(id);
+$('lang').onclick=()=>{const r=document.documentElement,en=r.lang==='nl';r.lang=en?'en':'nl';$('lang').textContent=en?'NL':'EN'};
+$('light').onclick=()=>$('room').classList.toggle('lit');
+$('range').oninput=e=>$('cmp').style.setProperty('--pos',e.target.value+'%');
+$('form').onsubmit=e=>{e.preventDefault();$('ok').style.display='block'};
+</script>
+</body>
+</html>
